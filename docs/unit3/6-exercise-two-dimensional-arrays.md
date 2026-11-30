@@ -59,5 +59,5 @@ and the name of the student with the **highest average**.
 
 ---
 
-<!-- **Next:** [Lesson 7: Objects →](7-objects.md) -->
-**Next:** Lesson 7: (available soon)
+**Next:** [Lesson 7: Objects →](7-objects.md)
+<!-- **Next:** Lesson 7: (available soon) -->

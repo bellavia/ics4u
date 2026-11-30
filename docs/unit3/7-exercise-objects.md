@@ -2,6 +2,8 @@
 
 **Previous:** [← Lesson 7: Objects](7-objects.md)
 
+**Due Date:** Wednesday, December 2nd, 2026
+
 !!! note "Reminder"
     Put `export {};` at the end of each file that doesn't already start
     with an `import`.
@@ -40,4 +42,5 @@ write the updated list back to the file.
 
 ---
 
-**Next:** [Assignment 2 →](7-assignment-2.md)
+<!-- **Next:** [Assignment 2 →](7-assignment-2.md) -->
+**Next:** Assignment 2: (available soon)

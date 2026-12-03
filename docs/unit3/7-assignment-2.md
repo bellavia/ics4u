@@ -2,6 +2,8 @@
 
 **Previous:** [← Exercise 7: Objects](7-exercise-objects.md)
 
+**Due Date:** Monday, December 7th, 2026
+
 This assignment covers Lessons 4–7. Create a new file for each
 question as noted below, inside your `unit-3` folder.
 
@@ -56,52 +58,11 @@ Requirements:
 - Don't allow the same song to be added twice
 - The menu choice must be validated
 
-## Question 3: File Statistics
+## Question 3: Tic-Tac-Toe
 
 *Application — 7 marks | Thinking — 2 marks | Communication — 1 mark*
 
-Create a new file named `u3-a2-3.ts`. Create a file named `numbers.txt`
-with one number per line:
-
-```
-5
-3
-8
-3
-9
-5
-3
-```
-
-Write functions that each take an array of numbers and return a result:
-
-- `mean(nums)` — the average
-- `median(nums)` — the middle value when sorted (average of the two
-  middle values if there is an even number of values). The array you
-  are given must **not** be changed.
-- `mode(nums)` — the value that appears most often (if there's a tie,
-  return the smallest of the tied values)
-- `range(nums)` — the largest value minus the smallest
-
-Read the numbers from the file, then output all four statistics (the
-mean to 2 decimal places).
-
-```
-Mean: 5.14
-Median: 5
-Mode: 3
-Range: 6
-```
-
-!!! note "Hint"
-    Your program should work for **any** file in this format, so test
-    it with other lists — including one with an even number of values.
-
-## Question 4: Tic-Tac-Toe
-
-*Application — 7 marks | Thinking — 2 marks | Communication — 1 mark*
-
-Create a new file named `u3-a2-4.ts`. Write a two-player tic-tac-toe
+Create a new file named `u3-a2-3.ts`. Write a two-player tic-tac-toe
 game using a 3×3 `string[][]` board. Players `X` and `O` take turns
 entering a row and a column (1–3). Your program must:
 
@@ -113,11 +74,11 @@ entering a row and a column (1–3). Your program must:
 - Use at least **three functions** (for example: displaying the board,
   checking for a winner, and getting a valid move)
 
-## Question 5: Student Records
+## Question 4: Student Records
 
 *Application — 7 marks | Thinking — 2 marks | Communication — 1 mark*
 
-Create a new file named `u3-a2-5.ts`. Create an `interface` named
+Create a new file named `u3-a2-4.ts`. Create an `interface` named
 `Student` with the properties `id` (number), `name` (string) and `marks`
 (an array of numbers). Store at least four `Student` objects in an
 array, then write functions to do each of the following:

@@ -42,5 +42,5 @@ write the updated list back to the file.
 
 ---
 
-<!-- **Next:** [Assignment 2 →](7-assignment-2.md) -->
-**Next:** Assignment 2: (available soon)
+**Next:** [Assignment 2 →](7-assignment-2.md)
+<!-- **Next:** Assignment 2: (available soon) -->

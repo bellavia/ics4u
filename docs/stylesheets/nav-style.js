@@ -7,5 +7,8 @@ document.addEventListener("DOMContentLoaded", function () {
     if (text.indexOf("Assignment") === 0) {
       link.classList.add("nav-assignment");
     }
+    if (text.indexOf("(Supplementary)") === 0) {
+      link.classList.add("nav-supplementary");
+    }
   });
 });

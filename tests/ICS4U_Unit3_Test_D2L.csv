@@ -1,0 +1,265 @@
+//ICS4U Unit 3 Test - Import into D2L Question Library via Quiz > Add/Edit Questions > Import
+"//15 Multiple Choice, 5 True/False, 4 Written Response (K/U or Comm), 1 Written Response (Application/Thinking)"
+"//Covers: Functions, Functions in Depth, Arrays, Array Methods, Arrays & Functions, Two-Dimensional Arrays, Objects"
+
+"//=== MULTIPLE CHOICE (1 mark each, 15 marks) ==="
+
+NewQuestion,MC
+ID,ICS4U-U3-MC1
+Title,Parameters and arguments
+QuestionText,"Given function add(a: number, b: number): number { return a + b; } and the call add(3, 4), what is the 3 called?"
+Points,1
+Difficulty,1
+Option,100,An argument,,Correct.
+Option,0,A parameter,,Parameters are the variables a and b in the function's declaration; 3 is the value passed in when calling.
+Option,0,A return value,,"The return value is what the function hands back (7), not what is passed in."
+Option,0,A return type,,"The return type is number, written after the brackets in the declaration."
+
+NewQuestion,MC
+ID,ICS4U-U3-MC2
+Title,Return ends the function
+QuestionText,"What is the output? function f(): number { return 1; console.log(""x""); return 2; } console.log(f());"
+Points,1
+Difficulty,2
+Option,100,1,,"Correct. As soon as return runs, the function ends and the rest is skipped."
+Option,0,2,,"The first return ends the function, so the second return is never reached."
+Option,0,x then 1,,The console.log after return is skipped because the function has already ended.
+Option,0,x then 2,,Nothing after the first return statement runs.
+
+NewQuestion,MC
+ID,ICS4U-U3-MC3
+Title,Shadowing
+QuestionText,What is the output? let x: number = 10; function change(): void { let x: number = 99; console.log(x); } change(); console.log(x);
+Points,1
+Difficulty,2
+Option,100,"99, then 10 (on separate lines)",,Correct. The local x inside the function hides the global x without changing it.
+Option,0,"99, then 99 (on separate lines)",,"The function's x is a separate local variable, so the global x is unchanged."
+Option,0,"10, then 10 (on separate lines)",,"Inside the function the local x (99) is used, not the global one."
+Option,0,A compile error because x is declared twice,,"The two variables are in different scopes, so this is allowed."
+
+NewQuestion,MC
+ID,ICS4U-U3-MC4
+Title,Parameters are copies
+QuestionText,What is the output? function addOne(n: number): number { n = n + 1; return n; } let score: number = 5; addOne(score); console.log(score);
+Points,1
+Difficulty,2
+Option,100,5,,"Correct. A number is passed as a copy, so the original is unchanged (and the returned value was not stored)."
+Option,0,6,,"The function changed its own copy of n, not the variable score."
+Option,0,1,,addOne adds 1 to its copy; the variable score still holds 5.
+Option,0,undefined,,score is a normal variable that still holds 5.
+
+NewQuestion,MC
+ID,ICS4U-U3-MC5
+Title,Default parameters
+QuestionText,"What is the output? function greetWith(userName: string, greeting: string = ""Hello""): void { console.log(greeting + "", "" + userName + ""!""); } greetWith(""Ada"");"
+Points,1
+Difficulty,1
+Option,100,"Hello, Ada!",,"Correct. No second argument was given, so the default ""Hello"" is used."
+Option,0,"undefined, Ada!",,"The default value is used when the argument is missing, so greeting is ""Hello""."
+Option,0,"Ada, Hello!",,"The arguments are matched to the parameters in order, and the output is built as greeting + userName."
+Option,0,A compile error because an argument is missing,,A parameter with a default value is optional when calling the function.
+
+NewQuestion,MC
+ID,ICS4U-U3-MC6
+Title,Going past the end
+QuestionText,"What does console.log(marks[5]) output? let marks: number[] = [88, 92, 75, 64, 97];"
+Points,1
+Difficulty,1
+Option,100,undefined,,"Correct. The valid indexes are 0 to 4; asking for a missing index gives undefined, not an error."
+Option,0,97,,"97 is at index 4, the last index (length - 1)."
+Option,0,0,,TypeScript does not make up a value for a missing element.
+Option,0,A compile error,,TypeScript does not warn about this; the result is undefined.
+
+NewQuestion,MC
+ID,ICS4U-U3-MC7
+Title,Counting in an array
+QuestionText,"What is the value of count after this code runs? let nums: number[] = [3, 7, 2, 9, 4]; let count: number = 0; for (const n of nums) { if (n > 4) { count++; } }"
+Points,1
+Difficulty,2
+Option,100,2,,Correct. Only 7 and 9 are greater than 4.
+Option,0,3,,"4 is not greater than 4, so it is not counted."
+Option,0,5,,count only goes up when the if-statement's condition is true.
+Option,0,0,,7 and 9 are both greater than 4.
+
+NewQuestion,MC
+ID,ICS4U-U3-MC8
+Title,Adding and removing
+QuestionText,"What is the output? let a: string[] = [""x"", ""y"", ""z""]; a.push(""w""); a.shift(); a.unshift(""v""); console.log(a);"
+Points,1
+Difficulty,3
+Option,100,"[ 'v', 'y', 'z', 'w' ]",,"Correct. push adds w to the end, shift removes x from the front, and unshift adds v to the front."
+Option,0,"[ 'v', 'x', 'y', 'z' ]",,"push(""w"") adds to the end and shift() removes the first element (x), so x is gone and w is still there."
+Option,0,"[ 'x', 'y', 'z', 'w' ]",,"shift() removes the first element and unshift(""v"") adds a new one to the front."
+Option,0,"[ 'v', 'y', 'z' ]",,"push(""w"") adds w to the end, and nothing removes it."
+
+NewQuestion,MC
+ID,ICS4U-U3-MC9
+Title,Inserting with splice
+QuestionText,"What is the output? let letters: string[] = [""a"", ""b"", ""c"", ""d"", ""e""]; letters.splice(1, 0, ""X""); console.log(letters);"
+Points,1
+Difficulty,3
+Option,100,"[ 'a', 'X', 'b', 'c', 'd', 'e' ]",,Correct. It removes 0 elements at index 1 and inserts X there.
+Option,0,"[ 'a', 'X', 'c', 'd', 'e' ]",,"That would happen with splice(1, 1, ""X""), which removes one element. Here the delete count is 0."
+Option,0,"[ 'X', 'a', 'b', 'c', 'd', 'e' ]",,The first argument 1 is the index where X is inserted (after a).
+Option,0,"[ 'a', 'b', 'c', 'd', 'e', 'X' ]",,splice inserts at the given index; push would add to the end.
+
+NewQuestion,MC
+ID,ICS4U-U3-MC10
+Title,Sorting numbers
+QuestionText,"What is the output? let nums: number[] = [10, 9, 100, 1]; nums.sort(); console.log(nums);"
+Points,1
+Difficulty,3
+Option,100,"[ 1, 10, 100, 9 ]",,Correct. By default sort() converts the elements to text and sorts them alphabetically.
+Option,0,"[ 1, 9, 10, 100 ]",,"That is the numeric order; it needs a compare function: sort((a, b) => a - b)."
+Option,0,"[ 100, 10, 9, 1 ]",,"That is descending numeric order, which needs sort((a, b) => b - a)."
+Option,0,"[ 10, 9, 100, 1 ]",,"sort() changes the array in place, so the order does change."
+
+NewQuestion,MC
+ID,ICS4U-U3-MC11
+Title,Arrays are references
+QuestionText,"What is the output? let original: number[] = [1, 2, 3]; let alias: number[] = original; alias[0] = 99; console.log(original);"
+Points,1
+Difficulty,2
+Option,100,"[ 99, 2, 3 ]",,Correct. alias and original are two names for the same array.
+Option,0,"[ 1, 2, 3 ]",,Assigning an array to another variable does not copy it; both names refer to the same array.
+Option,0,[ 99 ],,Only the first element changed; the others are still there.
+Option,0,"[ 1, 99, 3 ]",,"Index 0 is the first element, so the first element changes."
+
+NewQuestion,MC
+ID,ICS4U-U3-MC12
+Title,Passing an array to a function
+QuestionText,"What is the output? function addBonus(m: number[]): void { for (let i = 0; i < m.length; i++) { m[i] = m[i] + 5; } } let s: number[] = [60, 70]; addBonus(s); console.log(s);"
+Points,1
+Difficulty,3
+Option,100,"[ 65, 75 ]",,"Correct. A function receives access to the same array, so its changes are visible outside."
+Option,0,"[ 60, 70 ]",,"Unlike numbers and strings, an array is not copied when it is passed to a function."
+Option,0,"[ 5, 5 ]",,Each element has 5 added to it; they are not replaced by 5.
+Option,0,undefined,,"addBonus returns nothing, but the array s still exists and was changed."
+
+NewQuestion,MC
+ID,ICS4U-U3-MC13
+Title,2D array access
+QuestionText,"What is the value of grid[2][0]? let grid: number[][] = [[1, 2, 3], [4, 5, 6], [7, 8, 9]];"
+Points,1
+Difficulty,2
+Option,100,7,,Correct. The first index is the row (2 = the third row) and the second is the column (0 = the first column).
+Option,0,3,,"That is grid[0][2]; the row comes first, then the column."
+Option,0,8,,"8 is at row 2, column 1."
+Option,0,4,,"4 is at row 1, column 0."
+
+NewQuestion,MC
+ID,ICS4U-U3-MC14
+Title,Looping through a 2D array
+QuestionText,"What is the value of total? let grid: number[][] = [[1, 2], [3, 4], [5, 6]]; let total: number = 0; for (let row = 0; row < grid.length; row++) { total += grid[row][0]; }"
+Points,1
+Difficulty,3
+Option,100,9,,Correct. It adds the first element of each row: 1 + 3 + 5.
+Option,0,21,,That would add every element; this code only adds the element at column 0 of each row.
+Option,0,12,,"That is 2 + 4 + 6, the elements at column 1."
+Option,0,6,,"There are three rows, and each contributes a different number to the total."
+
+NewQuestion,MC
+ID,ICS4U-U3-MC15
+Title,Objects are references
+QuestionText,What is the output? let a = { x: 1 }; let b = a; b.x = 5; console.log(a.x);
+Points,1
+Difficulty,3
+Option,100,5,,Correct. b = a does not copy the object; a and b refer to the same object.
+Option,0,1,,"Assigning an object to another variable does not make a copy, so changing b also changes a."
+Option,0,undefined,,"The property x exists on the object, and it was changed to 5."
+Option,0,A compile error,,This is valid code; the properties of an object can be changed.
+
+"//=== TRUE / FALSE (1 mark each, 5 marks) ==="
+
+NewQuestion,TF
+ID,ICS4U-U3-TF1
+Title,Return vs console.log
+QuestionText,"True or False: If a function uses console.log() to display its result, other parts of the program can still use that result in a calculation."
+Points,1
+Difficulty,1
+TRUE,0,Incorrect - console.log() only displays a value. The program can only use a result that the function returns.
+FALSE,100,Correct - console.log() only shows a value on the screen. A function must return the value for the rest of the program to use it.
+
+NewQuestion,TF
+ID,ICS4U-U3-TF2
+Title,Default parameter order
+QuestionText,True or False: A parameter with a default value must come after the parameters that do not have one.
+Points,1
+Difficulty,2
+TRUE,100,"Correct - parameters with default values go last, so the caller can leave them out."
+FALSE,0,Incorrect - parameters with default values must be listed after the ones without.
+
+NewQuestion,TF
+ID,ICS4U-U3-TF3
+Title,Array parameters
+QuestionText,"True or False: When an array is passed to a function, the function receives a separate copy, so changes made inside the function do not affect the original array."
+Points,1
+Difficulty,2
+TRUE,0,"Incorrect - the function receives access to the same array, so changes inside the function are visible outside it."
+FALSE,100,"Correct - arrays are passed by reference, so the function works on the same array. Use slice() (or build a new array) to avoid changing the original."
+
+NewQuestion,TF
+ID,ICS4U-U3-TF4
+Title,Default sort
+QuestionText,True or False: Calling sort() on a number array with no compare function sorts the numbers from smallest to largest.
+Points,1
+Difficulty,2
+TRUE,0,Incorrect - by default sort() compares the numbers as text. A compare function is needed for numeric order.
+FALSE,100,"Correct - sort() sorts as text by default, so 100 comes before 9. Use sort((a, b) => a - b)."
+
+NewQuestion,TF
+ID,ICS4U-U3-TF5
+Title,Rows of a 2D array
+QuestionText,"True or False: If grid is a 2D array, then grid[1] is a whole row (an array), and grid[1][2] is one element in that row."
+Points,1
+Difficulty,1
+TRUE,100,Correct - the first index selects the row (an array) and the second selects an element within it.
+FALSE,0,"Incorrect - grid[1] is the whole second row, and grid[1][2] is the element at index 2 in that row."
+
+//=== WRITTEN RESPONSE (4 marks each: K/U 3 + Communication 1) ===
+
+NewQuestion,WR
+ID,ICS4U-U3-SA1
+Title,Functions [KU 3][COMM 1]
+QuestionText,"Explain the difference between a parameter and an argument. Then explain the difference between a function that returns a value and a function that only uses console.log() to display it, and why returning is usually more useful."
+Points,4
+Difficulty,1
+InitialText,
+AnswerKey,"A parameter is the variable listed in the function's declaration that receives a value (e.g., width in function area(width: number)); an argument is the actual value passed in when the function is called (e.g., the 4 in area(4)). A function that returns a value hands the result back to the code that called it (with the return statement), so it can be stored in a variable, used in a calculation or displayed. A function that only uses console.log() shows the value on the screen, but the program cannot use it afterwards (its return type is void). Returning is more useful because the same function can be reused in many different ways, and the caller decides what to do with the result. KU: 1 mark for parameter vs argument; 1 mark for return vs console.log; 1 mark for why returning is more useful (reusable, can be used in calculations, easier to test). Communication: 1 mark for clear, correct terminology."
+
+NewQuestion,WR
+ID,ICS4U-U3-SA2
+Title,Scope [KU 3][COMM 1]
+QuestionText,"Explain what scope is, and the difference between a local variable and a global variable. Then explain what is output by the code below and why: let x: number = 10; function change(): void { let x: number = 99; console.log(x); } change(); console.log(x);"
+Points,4
+Difficulty,2
+InitialText,
+AnswerKey,"Scope is the part of a program where a variable can be used. A local variable is declared inside a function and exists only while the function runs (the rest of the program cannot see it); a global variable is declared outside every function and can be read from inside functions. The code outputs 99 and then 10. This is called shadowing: the local x inside change() has the same name as the global x, so inside the function the local x (99) is used. It is a separate variable, so the global x is not changed and stays 10. KU: 1 mark for scope; 1 mark for local vs global; 1 mark for the correct output (99, 10) with the explanation (shadowing / separate variables). Communication: 1 mark for clear, correct terminology."
+
+NewQuestion,WR
+ID,ICS4U-U3-SA3
+Title,Arrays and references [KU 3][COMM 1]
+QuestionText,"Explain what happens when you write let b = a; where a is an array, and what happens to the original array when you pass it to a function that changes its elements. Describe two ways to avoid changing the original array."
+Points,4
+Difficulty,3
+InitialText,
+AnswerKey,"let b = a; does not make a copy; both a and b are names for the same array (they refer to the same array), so a change made through b is also seen through a. When an array is passed to a function it is passed by reference: the function receives access to the same array, so changes made inside the function are visible outside it (unlike numbers, strings and booleans, which are copied). Ways to avoid changing the original (any two): make a copy with slice() or the spread operator [...a] and change the copy; have the function build and return a new array (for example with map() or filter() or a loop that pushes onto a new array); do not modify the parameter. KU: 1 mark for let b = a (same array, not a copy); 1 mark for passing an array to a function (by reference, changes are visible outside); 1 mark for two correct ways to avoid changing the original. Communication: 1 mark for clear, correct terminology."
+
+NewQuestion,WR
+ID,ICS4U-U3-SA4
+Title,2D arrays and objects [KU 3][COMM 1]
+QuestionText,"For a 2D array called seats, write the code to read the value in the 3rd row and 2nd column, and the code that gives the number of rows and the number of columns. Then explain how an object is different from an array, and give an example of an object (with an interface) that describes a student with a name and an age."
+Points,4
+Difficulty,3
+InitialText,
+AnswerKey,"The value in the 3rd row and 2nd column is seats[2][1] (the row comes first and indexes start at 0). The number of rows is seats.length and the number of columns is seats[0].length (the length of a row). An array is an ordered list of values of the same type that are accessed by a number (index); an object is a collection of named properties (key: value pairs), each of which can have a different type, accessed by name (for example student.name). Example: interface Student { name: string; age: number; } let s: Student = { name: ""Ada"", age: 17 }; KU: 1 mark for seats[2][1]; 1 mark for seats.length and seats[0].length; 1 mark for the difference between an object and an array with a correct interface and object example. Communication: 1 mark for clear, correct terminology."
+
+"//=== APPLICATION / THINKING (higher-mark, marked manually) ==="
+NewQuestion,WR
+ID,ICS4U-U3-APP1
+Title,Marks analysis [APP 3][THINK 2][COMM 1]
+QuestionText,"Write a function called countAbove that takes an array of numbers and a limit, and returns how many of the numbers are greater than the limit. Then use it on the marks 72, 85, 90, 64, 78 and 55 to output how many marks are above 70, and how many are above 80."
+Points,6
+Difficulty,3
+InitialText,
+AnswerKey,"Sample solution: function countAbove(nums: number[], limit: number): number { let count: number = 0; for (let i = 0; i < nums.length; i++) { if (nums[i] > limit) { count++; } } return count; } let marks: number[] = [72, 85, 90, 64, 78, 55]; console.log(""Above 70: "" + countAbove(marks, 70)); console.log(""Above 80: "" + countAbove(marks, 80)); Output: Above 70: 4 / Above 80: 2. APPLICATION (3): function has typed parameters and a return type, and returns (does not print) the count (1); a correct loop and if-statement that counts the numbers greater than the limit (1); the function is called with the marks array and the output is correct (1). THINKING (2): the counter is set to 0 before the loop and returned after the loop (1); the limit is a parameter (not hard-coded) so the same function is reused for both 70 and 80 (1). COMMUNICATION (1): clear function and variable names with consistent indentation. Accept a for...of loop."

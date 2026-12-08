@@ -64,6 +64,8 @@ nav:
       - "Assignment 1": unit1/3-assignment.md
       - 4. Basic TypeScript Syntax: unit1/4-syntax-basics.md
       - "Assignment 2": unit1/4-assignment-2.md
+      - (Supplementary) 1 - StackBlitz instead of Replit: unit1/5-supplementary-stackblitz.md
+      - (Supplementary) 2 - TypeScript Project with StackBlitz: unit1/6-supplementary-stackblitz-typescript-project.md
   - Unit 2 - Review:
       - 1. Hello World & Output (Review): unit2/1-hello-world-output.md
       - "- Exercise 1": unit2/1-exercise-hello-world-output.md

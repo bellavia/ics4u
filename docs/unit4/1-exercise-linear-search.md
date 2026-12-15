@@ -71,5 +71,5 @@ missing target. Write the expected result beside each one in a comment.
 
 ---
 
-<!-- **Next:** [Lesson 2: Inserting & Deleting Elements →](2-inserting-and-deleting.md) -->
-**Next:** Lesson 2: (available soon)
+**Next:** [Lesson 2: Inserting & Deleting Elements →](2-inserting-and-deleting.md)
+<!-- **Next:** Lesson 2: (available soon) -->

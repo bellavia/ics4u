@@ -2,6 +2,8 @@
 
 **Previous:** [← Lesson 2: Inserting & Deleting Elements](2-inserting-and-deleting.md)
 
+**Due Date:** Thursday, December 17th, 2026
+
 !!! note "Reminder"
     Put `export {};` at the end of each file that doesn't already start
     with an `import`. For Questions 1 to 4, do **not** use `splice`,
@@ -76,4 +78,5 @@ which the loops visit the elements.
 
 ---
 
-**Next:** [Lesson 3: Bubble & Selection Sort →](3-bubble-and-selection-sort.md)
+<!-- **Next:** [Lesson 3: Bubble & Selection Sort →](3-bubble-and-selection-sort.md) -->
+**Next:** Lesson 3: (available soon)

@@ -103,8 +103,8 @@ nav:
   - Unit 4 - Searching, Sorting & Algorithms:
       - 1. Linear Search: unit4/1-linear-search.md
       - "- Exercise 1": unit4/1-exercise-linear-search.md
-      # - 2. Inserting and Deleting: unit4/2-inserting-and-deleting.md
-      # - "- Exercise 2": unit4/2-exercise-inserting-and-deleting.md
+      - 2. Inserting and Deleting: unit4/2-inserting-and-deleting.md
+      - "- Exercise 2": unit4/2-exercise-inserting-and-deleting.md
       # - 3. Bubble Sort & Selection Sort: unit4/3-bubble-and-selection-sort.md
       # - "- Exercise 3": unit4/3-exercise-bubble-and-selection-sort.md
       # - 4. Insertion Sort & Binary Search: unit4/4-insertion-sort-and-binary-search.md
@@ -159,8 +159,8 @@ exclude_docs: |
   # unit3/7-assignment-2.md
   # unit4/1-linear-search.md
   # unit4/1-exercise-linear-search.md
-  unit4/2-inserting-and-deleting.md
-  unit4/2-exercise-inserting-and-deleting.md
+  # unit4/2-inserting-and-deleting.md
+  # unit4/2-exercise-inserting-and-deleting.md
   unit4/3-bubble-and-selection-sort.md
   unit4/3-exercise-bubble-and-selection-sort.md
   unit4/4-insertion-sort-and-binary-search.md

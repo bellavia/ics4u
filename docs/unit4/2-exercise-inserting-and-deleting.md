@@ -78,5 +78,5 @@ which the loops visit the elements.
 
 ---
 
-<!-- **Next:** [Lesson 3: Bubble & Selection Sort →](3-bubble-and-selection-sort.md) -->
-**Next:** Lesson 3: (available soon)
+**Next:** [Lesson 3: Bubble & Selection Sort →](3-bubble-and-selection-sort.md)
+<!-- **Next:** Lesson 3: (available soon) -->

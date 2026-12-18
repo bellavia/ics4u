@@ -2,6 +2,8 @@
 
 **Previous:** [← Lesson 3: Bubble & Selection Sort](3-bubble-and-selection-sort.md)
 
+**Due Date:** Tuesday, January 5th, 2027
+
 !!! note "Reminder"
     Put `export {};` at the end of each file that doesn't already start
     with an `import`. Do **not** use the built-in `sort()` method in
@@ -81,4 +83,5 @@ you need to.)
 
 ---
 
-**Next:** [Lesson 4: Insertion Sort & Binary Search →](4-insertion-sort-and-binary-search.md)
+<!-- **Next:** [Lesson 4: Insertion Sort & Binary Search →](4-insertion-sort-and-binary-search.md) -->
+**Next:** Lesson 4: (available soon)

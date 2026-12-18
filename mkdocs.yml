@@ -105,8 +105,8 @@ nav:
       - "- Exercise 1": unit4/1-exercise-linear-search.md
       - 2. Inserting and Deleting: unit4/2-inserting-and-deleting.md
       - "- Exercise 2": unit4/2-exercise-inserting-and-deleting.md
-      # - 3. Bubble Sort & Selection Sort: unit4/3-bubble-and-selection-sort.md
-      # - "- Exercise 3": unit4/3-exercise-bubble-and-selection-sort.md
+      - 3. Bubble Sort & Selection Sort: unit4/3-bubble-and-selection-sort.md
+      - "- Exercise 3": unit4/3-exercise-bubble-and-selection-sort.md
       # - 4. Insertion Sort & Binary Search: unit4/4-insertion-sort-and-binary-search.md
       # - "- Exercise 4": unit4/4-exercise-insertion-sort-and-binary-search.md
       # - 5. Analysing Algorithms: unit4/5-analysing-algorithms.md
@@ -161,8 +161,8 @@ exclude_docs: |
   # unit4/1-exercise-linear-search.md
   # unit4/2-inserting-and-deleting.md
   # unit4/2-exercise-inserting-and-deleting.md
-  unit4/3-bubble-and-selection-sort.md
-  unit4/3-exercise-bubble-and-selection-sort.md
+  # unit4/3-bubble-and-selection-sort.md
+  # unit4/3-exercise-bubble-and-selection-sort.md
   unit4/4-insertion-sort-and-binary-search.md
   unit4/4-exercise-insertion-sort-and-binary-search.md
   unit4/5-analysing-algorithms.md
